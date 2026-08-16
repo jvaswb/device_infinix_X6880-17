@@ -435,7 +435,8 @@ PRODUCT_PACKAGES += \
     libsqlite.vendor \
     libdumpstateutil.vendor
 
-# Shipping API levels
+# Shipping API level
+BOARD_SHIPPING_API_LEVEL := 31
 PRODUCT_SHIPPING_API_LEVEL := 33
 
 # Soong namespaces
